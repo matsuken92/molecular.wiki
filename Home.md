@@ -1,4 +1,4 @@
-```
+```sh
 mkdir -p ~/work/molecular/input
 cd ~/work/molecular/input
 kaggle competitions download -c champs-scalar-coupling
@@ -12,4 +12,9 @@ sudo chmod 777 train.csv
 sudo chmod 777 test.csv
 sudo chmod 777 structures.csv
 sudo chmod 777 sample_submission.csv
+```
+
+
+```sh
+kaggle competitions submit -c champs-scalar-coupling -f submission.csv -m "Message"
 ```
