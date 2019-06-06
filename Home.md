@@ -21,5 +21,7 @@ kaggle competitions submit -c champs-scalar-coupling -f submission.csv -m "Messa
 
 
 ```sh
-scp -i ~/key/google_compute_engine -r 10.138.0.13:/home/kenichi.matsui/work/molecular/processed/v001/ ./
+cd ~/work
+scp -i ~/key/google_compute_engine -r 10.138.0.13:/home/kenichi.matsui/work/molecular/ ./
+# scp -i ~/key/google_compute_engine -r 10.138.0.13:/home/kenichi.matsui/work/molecular/processed/v001/ ./
 ```
