@@ -18,3 +18,8 @@ sudo chmod 777 sample_submission.csv
 ```sh
 kaggle competitions submit -c champs-scalar-coupling -f submission.csv -m "Message"
 ```
+
+
+```sh
+scp -i ~/key/google_compute_engine -r 10.138.0.13:/home/kenichi.matsui/work/molecular/processed/v001/ ./
+```
