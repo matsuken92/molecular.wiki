@@ -25,3 +25,17 @@ cd ~/work
 scp -i ~/key/google_compute_engine -r 10.138.0.13:/home/kenichi.matsui/work/molecular/ ./
 # scp -i ~/key/google_compute_engine -r 10.138.0.13:/home/kenichi.matsui/work/molecular/processed/v001/ ./
 ```
+
+
+```sh
+
+
+scp -i ~/key/google_compute_engine -r 10.138.0.18:/home/kenichi.matsui/work/molecular/processed/v003/*.* ./
+scp -i ~/key/google_compute_engine -r 10.138.0.18:/home/kenichi.matsui/work/molecular/processed/v003/v003_033/*.* ./
+
+scp -i ~/key/google_compute_engine -r 10.138.0.18:/home/kenichi.matsui/work/molecular/input/sample_submission.csv ./
+scp -i ~/key/google_compute_engine -r 10.138.0.18:/home/kenichi.matsui/work/molecular/input/train.csv ./
+scp -i ~/key/google_compute_engine -r 10.138.0.18:/home/kenichi.matsui/work/molecular/input/test.csv ./
+scp -i ~/key/google_compute_engine -r 10.138.0.18:/home/kenichi.matsui/work/molecular/input/structures.csv ./
+scp -i ~/key/google_compute_engine -r 10.138.0.18:/home/kenichi.matsui/work/molecular/input/scalar_coupling_contributions.csv ./
+```
