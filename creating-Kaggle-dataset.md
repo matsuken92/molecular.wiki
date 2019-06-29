@@ -8,3 +8,5 @@ kaggle datasets init -p /path/to/dataset
 kaggle datasets create -p /path/to/dataset
 ```
 
+
+https://www.kaggle.com/kenmatsu4/molecular_dataset_v003_033
