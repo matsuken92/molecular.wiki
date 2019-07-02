@@ -14,4 +14,9 @@ chmod 600 authorized_keys
 rm -f id_rsa.pub
 ```
 
-#### 
+#### アクセス
+```
+sudo apt-get install sshfs
+cd ~/work/share
+sshfs kenichi.matsui@34.73.49.77:/kaggle/microsoft-malware-prediction/ .
+```
