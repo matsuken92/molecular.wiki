@@ -20,3 +20,12 @@ sudo apt-get install sshfs
 cd ~/work/share
 sshfs kenichi.matsui@34.73.49.77:/kaggle/microsoft-malware-prediction/ .
 ```
+
+### user追加
+```
+sudo useradd yoichi.yamakawa
+sudo passwd yoichi.yamakawa
+cd  /home
+sudo mkdir yoichi.yamakawa
+sudo chown yoichi.yamakawa:yoichi.yamakawa ./yoichi.yamakawa
+```
