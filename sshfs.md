@@ -29,6 +29,5 @@ cd  /home
 sudo mkdir yoichi.yamakawa
 sudo chown yoichi.yamakawa:yoichi.yamakawa ./yoichi.yamakawa
 
-sshfs yoichi.yamakawa@35.203.178.53:/home/yoichi.yamakawa/molecular/ .
-sshfs yoichi.yamakawa@35.203.178.53:/molecular/ .
+sshfs -i  yoichi.yamakawa@35.203.178.53:/home/yoichi.yamakawa/molecular/ .  -o IdentityFile=＜秘密鍵パス＞
 ```
