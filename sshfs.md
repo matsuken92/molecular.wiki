@@ -31,3 +31,7 @@ sudo chown yoichi.yamakawa:yoichi.yamakawa ./yoichi.yamakawa
 
 sshfs -i  yoichi.yamakawa@35.203.178.53:/home/yoichi.yamakawa/molecular/ .  -o IdentityFile=＜秘密鍵パス＞
 ```
+
+```
+sshfs  kenichi.matsui@10.138.0.18:/home/kenichi.matsui/work/molecular/share/ .  -o IdentityFile=~/key/google_compute_engine 
+```
