@@ -1,0 +1,2 @@
+```
+conda install -y clang_osx-64 clangxx_osx-64 gfortran_osx-64
