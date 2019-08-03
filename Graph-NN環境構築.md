@@ -16,4 +16,5 @@ pip install --verbose --no-cache-dir torch-sparse
 #python setup.py install
 
 conda install -c rdkit rdkit
+pip install dscribe
 ```
