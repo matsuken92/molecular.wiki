@@ -6,5 +6,5 @@ git clone https://github.com/rusty1s/pytorch_scatter.git
 cd pytorch_scatter.git
 python setup.py install
 
-conda install -c conda-forge rdkit
+conda install -c rdkit rdkit
 ```
