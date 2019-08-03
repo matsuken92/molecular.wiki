@@ -1,3 +1,5 @@
+https://pytorch-geometric.readthedocs.io/en/latest/notes/installation.html
+
 ```
 pip install torch_geometric
 pip install torch_sparse
